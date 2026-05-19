@@ -13,7 +13,7 @@
 }
 
 .busan-img {
-  width: 165vh;
+  width: 185vh;
   object-fit: contain;
 }
 .image-one {
@@ -64,6 +64,7 @@ h1, h2, h3, h4, h5 {
   font-style: italic;
   margin-top: 24px;
   margin-bottom: 40px;
+  text-align: center;
 }
 
 #content-list p {
@@ -80,3 +81,21 @@ h1, h2, h3, h4, h5 {
   margin-bottom: 64px;
 }
 
+.bom-para {
+  margin-bottom: 60px;
+}
+
+.description {
+   font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  text-align: center;
+}
+
+.creditos {
+   display: flex;
+ justify-content: center;
+ align-items: center;
+ color: black;
+ margin-top: 50px;
+ margin-bottom: 50px;
+}
