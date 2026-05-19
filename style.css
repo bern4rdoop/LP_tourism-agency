@@ -4,16 +4,41 @@
   padding: 0%;
 }
 
-body::-webkit-scrollbar {
-  display: none;
+#page {
+  margin: 40px;
+  width: 185vh;
+  display: flex;
+  flex-wrap: wrap;
+  
 }
 
-body {
-border: solid;  
-  margin-top: 88px;
-  margin-left: 80px;
-  margin-right: 80px;
-  
+.busan-img {
+  width: 165vh;
+  object-fit: contain;
+}
+.image-one {
+    width: 155vh;
+    margin-bottom: 20px;
+    object-fit: contain;
+}
+
+.image-two {
+width: 155vh;
+
+margin-top: 48px;
+margin-bottom: 20px;
+object-fit: contain;
+}
+
+.image-three {
+width: 155vh;
+margin-top: 48px;
+margin-bottom: 20px;
+object-fit: contain;
+}
+
+body::-webkit-scrollbar {
+  display: none;
 }
 
 h1 {
@@ -21,7 +46,9 @@ h1 {
   margin-top: 8px;
 }
 
-
+h2 {
+  margin-bottom: 8px;
+}
 
 h1, h2, h3, h4, h5 {
   font-size: 36px;
@@ -35,9 +62,21 @@ h1, h2, h3, h4, h5 {
 .font-italic {
   font-family: "Open Sans", sans-serif;
   font-style: italic;
+  margin-top: 24px;
+  margin-bottom: 40px;
 }
 
 #content-list p {
   font-family: "Open Sans", sans-serif;
   font-weight: 400;
 }
+
+.indic {
+  color: brown;
+  margin-top: 64px;
+}
+
+.inf-busan {
+  margin-bottom: 64px;
+}
+
