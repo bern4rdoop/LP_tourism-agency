@@ -25,4 +25,19 @@ h1 {
 
 h1, h2, h3, h4, h5 {
   font-size: 36px;
+  font-family: "Open Sans", sans-serif;
+}
+
+.introduction {
+   font-family: "Open Sans", sans-serif;
+}
+
+.font-italic {
+  font-family: "Open Sans", sans-serif;
+  font-style: italic;
+}
+
+#content-list p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
 }
